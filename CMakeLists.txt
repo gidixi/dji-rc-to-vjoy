@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 project(dji-rc-to-vjoy
     VERSION     2.0.0
     DESCRIPTION "DJI Phantom RC -> vJoy bridge with GUI, calibration and tray icon"
-    HOMEPAGE_URL "https://github.com/giuseppedesolda/dji-rc-to-vjoy"
+    HOMEPAGE_URL "https://github.com/gidixi/dji-rc-to-vjoy"
     LANGUAGES   CXX
 )
 

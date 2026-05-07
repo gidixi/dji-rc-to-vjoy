@@ -57,7 +57,7 @@ Per **compilare** dai sorgenti:
 ## Installazione (uso veloce)
 
 1. Scarica l'ultima release pre-compilata dalla pagina
-   [Releases](https://github.com/giuseppedesolda/dji-rc-to-vjoy/releases) di
+   [Releases](https://github.com/gidixi/dji-rc-to-vjoy/releases) di
    GitHub (oppure compila tu stesso, vedi sotto).
 2. Installa il driver DJI e installa vJoy.
 3. In **Configure vJoy** abilita il device 1 con almeno gli assi
@@ -210,7 +210,7 @@ git push -u origin main
 ```
 
 > Sostituisci `<tuo-utente>` con il tuo nome utente GitHub. Nel README ho
-> usato `giuseppedesolda` come placeholder negli URL: aggiornalo se il tuo
+> usato `gidixi` come placeholder negli URL: aggiornalo se il tuo
 > profilo è diverso.
 
 ---
